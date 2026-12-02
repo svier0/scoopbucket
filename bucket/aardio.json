@@ -1,5 +1,5 @@
 {
-    "version": "46.46.0",
+    "version": "46.46.4",
     "description": "aardio 桌面软件快速开发工具 历经 22 年活跃更新。小轻快，永久免费。",
     "homepage": "https://aardio.com",
     "license": "-",
@@ -18,7 +18,7 @@
         "jsonpath": "$.version"
     },
     "url": "https://d.aardio.com/ide/aardio.7z",
-    "hash": "1395a7dd640c0a8077ec37c581d01346ce59b8d617d511383397436b215a26eb",
+    "hash": "d44e97606c9e60f1c2ae811e88a34f8918920690b770ff3b74fb2fbd177ae0f4",
     "autoupdate": {
         "url": "https://d.aardio.com/ide/aardio.7z"
     }
