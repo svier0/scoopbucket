@@ -28,6 +28,6 @@
             "url": "https://api.github.com/repos/tangency-labs/solidcraft/releases/tags/v$version",
             "regex": "\"name\":\\s*\"solidcraft-$version-windows-x64-portable\\.zip\"[^}]*\"digest\":\\s*\"sha256:([a-f0-9]{64})\""
         },
-        "extract_dir": "solidcraft-$version-windows-x64-portable",
+        "extract_dir": "solidcraft-$version-windows-x64-portable"
     }
 }
