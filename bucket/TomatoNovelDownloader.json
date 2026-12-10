@@ -1,5 +1,5 @@
 {
-    "version": "2.5.1",
+    "version": "2.5.2",
     "description": "番茄小说下载器",
     "homepage": "https://github.com/zhongbai2333/Tomato-Novel-Downloader",
     "license": "MIT",
@@ -24,8 +24,8 @@
     "checkver": {
         "github": "https://github.com/zhongbai2333/Tomato-Novel-Downloader"
     },
-    "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.1/TomatoNovelDownloader-Win64-v2.5.1.exe",
-    "hash": "0082aea93dfacf3a38609309dcc19f524a5278a58100dd203ec814e0701502b1",
+    "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.2/TomatoNovelDownloader-Win64-v2.5.2.exe",
+    "hash": "0bfbbcfee5e30e0c18f221b3c007fe18e98e037a39b9123dab3f930d394fda31",
     "autoupdate": {
         "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v$version/TomatoNovelDownloader-Win64-v$version.exe"
     }
