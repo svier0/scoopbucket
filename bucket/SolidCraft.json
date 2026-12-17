@@ -1,11 +1,11 @@
 {
-    "version": "0.66.0",
+    "version": "0.67.1",
     "description": "solidcraft",
     "homepage": "https://solidcraft.io",
     "license": "Apache2.0",
-    "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.66.0/solidcraft-0.66.0-windows-x64-portable.zip",
-    "hash": "6835af0a86cbfdf87f9f285c583e1d326f9bbb9b0f91fc834b683901b21acaf6",
-    "extract_dir": "solidcraft-0.66.0-windows-x64-portable",
+    "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.67.1/solidcraft-0.67.1-windows-x64-portable.zip",
+    "hash": "95d87db803be5a8f468c355f1a685b15d89cccbb060977a07a8f95e79117e41d",
+    "extract_dir": "solidcraft-0.67.1-windows-x64-portable",
     "post_install": [
         
     ],
