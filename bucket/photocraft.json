@@ -1,10 +1,10 @@
 {
-    "version": "0.24.6",
+    "version": "0.25.0",
     "description": "Photoshop",
     "homepage": "https://getartcraft.com/apps/photocraft",
     "license": "MIT,Apache2.0",
-    "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
-    "hash": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb",
+    "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64-portable.zip",
+    "hash": "02b8f66fe19fbb1f60e7d2754c1edd085d89cc8b0b275e1d56b384235621b9e5",
     "extract_dir": "photocraft-0.23.1-windows-x64-portable",
     "post_install": [
         
